@@ -6,7 +6,7 @@
 - MSSV: 2A202603932
 - Lớp: K5 · L3/L4 · Track2 · Day19
 - Repo bài nộp: `https://github.com/common-maker/K5-L3L4-Track2-Day19-NguyenVanHau-2A202603932-Lakehouse-AI-Data`
-- Commit được nộp: (cập nhật theo commit mới nhất trên nhánh `main` sau khi push)
+- Commit được nộp: a188e6d93a0bf332e111a6935d512397d1240f50
 - Python, hệ điều hành và phiên bản dependency thực tế:
   - Hệ điều hành: Windows
   - Python: `3.11.9`
